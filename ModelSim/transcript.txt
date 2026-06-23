@@ -1,0 +1,100 @@
+# //  ModelSim SE-64 2021.3 Jul 13 2021 Linux 6.1.0-17-amd64
+# //
+# //  Copyright 1991-2021 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  ModelSim SE-64 and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+cd {/home/lucas.volkweis/Downloads/mips_vhdl/}
+do sim.do
+# Model Technology ModelSim SE-64 vmap 2021.3 Lib Mapping Utility 2021.07 Jul 13 2021
+# vmap work work 
+# Copying /soft64/mentor/ferramentas/modelsim/2021/linux_x86_64/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# Model Technology ModelSim SE-64 vcom 2021.3 Compiler 2021.07 Jul 13 2021
+# Start time: 09:08:07 on Jul 09,2024
+# vcom -reportprogress 300 pack_mips_fsd.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package std_logic_arith
+# -- Loading package STD_LOGIC_UNSIGNED
+# -- Compiling package pMips
+# -- Compiling package body pMips
+# -- Loading package pMips
+# End time: 09:08:07 on Jul 09,2024, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim SE-64 vcom 2021.3 Compiler 2021.07 Jul 13 2021
+# Start time: 09:08:07 on Jul 09,2024
+# vcom -reportprogress 300 mipsFSD.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package std_logic_arith
+# -- Loading package STD_LOGIC_UNSIGNED
+# -- Loading package pMips
+# -- Compiling entity regnbit
+# -- Compiling architecture regn of regnbit
+# -- Compiling entity reg_bank
+# -- Compiling architecture reg_bank of reg_bank
+# -- Loading entity regnbit
+# -- Loading package STD_LOGIC_SIGNED
+# -- Compiling entity alu
+# -- Compiling architecture alu of alu
+# -- Compiling entity datapath
+# -- Compiling architecture datapath of datapath
+# -- Loading entity reg_bank
+# -- Loading entity alu
+# -- Compiling entity control_unit
+# -- Compiling architecture control_unit of control_unit
+# -- Compiling entity mipsFSD
+# -- Compiling architecture a1 of mipsFSD
+# -- Loading entity datapath
+# -- Loading entity control_unit
+# End time: 09:08:07 on Jul 09,2024, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim SE-64 vcom 2021.3 Compiler 2021.07 Jul 13 2021
+# Start time: 09:08:07 on Jul 09,2024
+# vcom -reportprogress 300 mipsFSD_tb.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package std_logic_arith
+# -- Loading package STD_LOGIC_UNSIGNED
+# -- Compiling entity RAM_mem
+# -- Compiling architecture RAM_mem of RAM_mem
+# -- Loading package pMips
+# -- Compiling entity CPU_tb
+# -- Compiling architecture cpu_tb of cpu_tb
+# -- Loading entity mipsFSD
+# -- Loading entity RAM_mem
+# End time: 09:08:08 on Jul 09,2024, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc=lprn" -t ps work.cpu_tb 
+# Start time: 09:08:08 on Jul 09,2024
+# ** Note: (vsim-3812) Design is being optimized...
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.std_logic_arith(body)
+# Loading ieee.std_logic_unsigned(body)
+# Loading work.pmips(body)
+# Loading work.cpu_tb(cpu_tb)#1
+# Loading work.mipsfsd(a1)#1
+# Loading ieee.std_logic_signed(body)
+# Loading work.datapath(datapath)#1
+# Loading work.regnbit(regn)#1
+# Loading work.reg_bank(reg_bank)#1
+# Loading work.alu(alu)#1
+# Loading work.regnbit(regn)#2
+# Loading work.control_unit(control_unit)#1
+# Loading work.ram_mem(ram_mem)#1
+# Loading work.ram_mem(ram_mem)#2
+# 1
+# 1
